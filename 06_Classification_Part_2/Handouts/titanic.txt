@@ -1,0 +1,23 @@
+The titanic was a British passenger liner operated by the White Star Line, which sank in the North Atlantic Ocean on 15 April 1912 after striking an iceberg during her maiden voyage from Southampton, England, to New York City, United States. Of the estimated 2,224 passengers and crew aboard, more than 1,500 died, making it the deadliest sinking of a single ship up to that time. This event was made even more famous by its movie in 1997.
+
+Variables
+
+ Variable Name  Description                             Examples / Key
++--------------+---------------------------------------+------------------------------------+
+| Survival     | if the passenger survived             | 0=No, 1=Yes                        |
+| PassengerId  | the passenger's ID for the trip       |                                    |
+| Pclass       | the passenger's ticket class          | 1=1st, 2=2nd, 3=3rd                |
+| Name         | the passenger's name                  |                                    |
+| Gender       | the passenger's gender                | male, female                       |
+| Age          | the passenger's age in years          |                                    |
+| SibSp        | the number of siblings and spouses    |                                    |
+|              | the passenger had on board.           |                                    |
+| Parch        | the number of parents and children    |                                    |
+|              | the passenger had on board.           |                                    |
+| Ticket       | the passenger's ticket number         |                                    |
+| Fare         | how much the passenger paid for their |                                    |
+|              | ticket                                |                                    |
+| Cabin        | the passenger's cabin number          |                                    |
+| Embarked     | Which port the passenger left from    | C=Cherbourg, Q=Queenstown, and     |
+|              |                                       | S=Southampton                      |
++--------------+---------------------------------------+------------------------------------+

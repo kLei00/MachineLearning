@@ -1,0 +1,9 @@
+The data set (final_score.csv) has 200 observations on whether or not a student passed their final test based on how many missing assignments they had this term and how many hours they spent studying for the final.
+
+Variables
+
++----------------+------------------------------------------------------------------+
+| Missing Work   | The number of missing assignments the students had for the class |
+| Hours Studied  | The amount of time the student spent studying for the final test |
+| Passed Final   | 0 if not passed, 1 if passed                                     |
++----------------+------------------------------------------------------------------+

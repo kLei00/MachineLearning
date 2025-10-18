@@ -1,0 +1,5 @@
+The four independent variables Variance_Wavelet, Skewness_Wavelet, Curtosis_Wavelet, and
+Image_Entropy are values from an advanced mathematical process [Wavelet Transform tool]
+that takes an image and converts it to a quantitative value (understanding this process
+is beyond the scope of the class).  Class is a value of 0 (not counterfeit) and 1
+(counterfeit)

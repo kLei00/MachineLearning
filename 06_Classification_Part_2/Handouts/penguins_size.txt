@@ -1,0 +1,13 @@
+Our goal is to create a model that can help predict a species of a penguin based on physical attributes,
+then we can use that model to help researchers classify penguins in the field, instead of needing an
+experienced biologist. The dataset penguins_size.csv contains the following information
+
+-----------------------------------------------------------------------
+| species           | penguin species (Chinstrap, Adélie, or Gentoo)  |
+| island            | island name (Dream, Torgersen, or Biscoe)       |
+| culmen_length_mm  | length (mm) of the upper ridge of a bird's beak |
+| culmen_depth_mm   | depth (mm) of the upper ridge of a bird's beak  |
+| flipper_length_mm | flipper length (mm)                             |
+| body_mass_g       | body mass (g)                                   |
+| sex               | penguin sex (MALE, FEMALE)                      |
+-----------------------------------------------------------------------

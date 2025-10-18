@@ -1,0 +1,1 @@
+Here is a synthetic dataset that includes several patients' age, physical scores, and if they passed a health test (0=No, 1=Yes).

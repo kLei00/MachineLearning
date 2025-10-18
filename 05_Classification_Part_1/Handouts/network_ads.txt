@@ -1,0 +1,1 @@
+Since companies pay a lot for ads, they often want to ensure they get business from them. The data set (network_ads.csv) shows who bought their product (1 for yes, 0 for no) based on their gender, age, and yearly salary.

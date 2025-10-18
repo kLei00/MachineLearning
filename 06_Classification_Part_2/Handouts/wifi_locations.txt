@@ -1,0 +1,15 @@
+The data set contains wifi signal strength observed from 7 wifi devices on a smartphone collected in indoor space. The data could be used to estimate the location in one of the four rooms.
+
+Variables:
+
++---------+---------------------------+
+| Wifi 1  | Signal strength of wifi 1 |
+| Wifi 2  | Signal strength of wifi 2 |
+| Wifi 3  | Signal strength of wifi 3 |
+| Wifi 4  | Signal strength of wifi 4 |
+| Wifi 5  | Signal strength of wifi 5 |
+| Wifi 6  | Signal strength of wifi 6 |
+| Wifi 7  | Signal strength of wifi 7 |
+| Wifi 8  | Signal strength of wifi 8 |
+| Room    | One of the four rooms     |
++---------+---------------------------+

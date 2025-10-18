@@ -1,0 +1,17 @@
+Contrary to popular belief, burritos exist in more than three dimensions, and they transcend the physical limitations of space. From polling several San Diegans, we’ve established the ten core dimensions of the San Diego burrito. All of these measures (except for Volume, Cost, and Overall) are rated on a scale from 0 to 5, 0 being terrible and five being optimal.
+
+--------------------------------------------------------------------------------------
+| Location     | the name of the restaurant                                          |
+| Yelp         | the average yelp review                                             |
+| Google       | the average yelp review                                             |
+| Cost         | how much the burrito costs                                          |
+| Tortilla     | how good the tortilla is                                            |
+| Temp         | just like Goldilocks fairy tale                                     |
+| Meat         | how good the meat is                                                |
+| Fillings     | how good are the non-meat ingredients are                           |
+| Meat:filling | ratio between meat and non-meat                                     |
+| Uniformity   | bites full of sour cream and cheese with no meat are disappointing. |
+| Salsa        | quality and variety of salsa                                        |
+| Wrap         | how well the burrito stays intact                                   |
+| Overall      | how good the burrito is overall (Fair, Good, Very Good)             |
+--------------------------------------------------------------------------------------

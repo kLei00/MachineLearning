@@ -1,0 +1,1 @@
+Mice are often used to test new medicine. The file mouse_viral_study.csv holds 400 mice infected with the same disease and if they are still infected two weeks after different doses of two different medicines.

@@ -1,0 +1,1 @@
+We know that the older a person, the more likely their hearing will deteriorate. The data set hearing_test.csv can be used to determine if there is a correlation between a person's age and physical score and how well they hear.

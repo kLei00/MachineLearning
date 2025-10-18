@@ -1,0 +1,4 @@
+ Gene expression levels are calculated by the ratio between the expression of the target gene (i.e., the gene of interest) [Gene One] and the expression of one or more reference genes (often household genes)[Gene Two]. A value of one in cancer present (1) means that the target gene has cancer.
+
+
+More info on gene expression: https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/gene-expression-level
